@@ -1,0 +1,9 @@
+{
+  "id": 31,
+  "firstName": "TestName",
+  "lastName": "TestLastname",
+  "email": "testmail@email.com",
+  "gender": "male",
+  "seniority": "senior",
+  "experience": "master of developer"
+}

@@ -1,0 +1,57 @@
+{
+  "data": [
+    {
+      "id": 6,
+      "firstName": "Elena",
+      "lastName": "Martinez",
+      "email": "elena.martinez@mail.com",
+      "gender": "female",
+      "seniority": "trainee",
+      "experience": ""
+    },
+    {
+      "id": 7,
+      "firstName": "Sofia",
+      "lastName": "Martinez",
+      "email": "sofia.martinez@mail.com",
+      "gender": "female",
+      "seniority": "jr",
+      "experience": ""
+    },
+    {
+      "id": 8,
+      "firstName": "Carlos",
+      "lastName": "Ramirez",
+      "email": "carlos.ramirez@mail.com",
+      "gender": "male",
+      "seniority": "jr",
+      "experience": ""
+    },
+    {
+      "id": 9,
+      "firstName": "Luis",
+      "lastName": "Torres",
+      "email": "luis.torres@mail.com",
+      "gender": "x",
+      "seniority": "jr",
+      "experience": ""
+    },
+    {
+      "id": 10,
+      "firstName": "Jose",
+      "lastName": "Fernandez",
+      "email": "jose.fernandez@mail.com",
+      "gender": "female",
+      "seniority": "trainee",
+      "experience": ""
+    }
+  ],
+  "meta": {
+    "page": 2,
+    "size": 5,
+    "total": 30,
+    "totalPages": 6,
+    "hasNext": true,
+    "hasPrevious": true
+  }
+}

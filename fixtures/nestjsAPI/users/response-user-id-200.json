@@ -1,0 +1,9 @@
+{
+  "id": 1,
+  "firstName": "Juan",
+  "lastName": "Perez",
+  "email": "juan.perez@mail.com",
+  "gender": "male",
+  "seniority": "semi-senior",
+  "experience": "3 years of experience in software development"
+}

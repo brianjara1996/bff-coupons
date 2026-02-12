@@ -1,0 +1,73 @@
+# Versioning and metadata
+.git
+.gitignore
+.dockerignore
+
+# IDEs and editors
+/.idea
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+
+# IDE - VSCode
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+debug.json
+
+# OS
+.DS_Store
+.npmrc
+.nvmrc
+
+# Tests
+/coverage
+/.nyc_output
+test-results
+test-report.xml
+junit.xml
+sonar-project.properties
+gl-sast-report.json
+gl-secret-detection-report.json
+semgrep.sarif
+
+# ENVIROMENTS
+.*.env
+.env.*
+.env
+
+# FILES
+*.tgz
+*.zip
+*.rar
+
+# DATA
+.mongo_data
+.postgres_data
+.mysql-data
+.redis_data
+.elasticsearch-data/
+.opensearch-data
+
+# Files not required for production
+Dockerfile
+README.md
+.eslintrc.js
+.versionrc.js
+CHANGELOG.md
+jest.config.ts
+jest.setup.ts
+version.txt

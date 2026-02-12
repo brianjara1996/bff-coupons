@@ -1,0 +1,9 @@
+{
+  "errors": {
+    "type": "https://developers.prismamediosdepago.com/portal/",
+    "code": "API-PRISMA-NOT_FOUND",
+    "status": 404,
+    "message": "There is nothing here",
+    "instance": "/v1/nestjs-template/characters?page=9999"
+  }
+}

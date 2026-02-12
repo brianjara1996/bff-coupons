@@ -1,0 +1,10 @@
+{
+  "errors": {
+    "type": "https://developers.prismamediosdepago.com/portal/",
+    "code": "API-PRISMA-BAD_REQUEST",
+    "status": 400,
+    "title": "Bad Request",
+    "message": "The page #1000 is greater than the total pages.",
+    "instance": "/v1/nestjs-template/users?page=1000"
+  }
+}

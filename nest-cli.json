@@ -1,0 +1,10 @@
+{
+  "$schema": "https://json.schemastore.org/nest-cli",
+  "collection": "@nestjs/schematics",
+  "sourceRoot": "src",
+  "compilerOptions": {
+    "plugins": ["@nestjs/swagger"],
+    "webpack": true,
+    "webpackConfigPath": "./node_modules/@tiimiit-nestjs-toolkit/commons/dist-src/nestjs-build-config/webpack.config.js"
+  }
+}

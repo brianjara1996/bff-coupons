@@ -1,0 +1,6 @@
+include:
+  - project: 'arquitectura-prisma/arquitectura/global_ci/npm'
+    file: '/apps-be/trunk-based/template.yml'
+    ref: v6.0.1
+variables:
+  RUNNER_TAG: _REPLACE_RUNNER_TAG_HERE_

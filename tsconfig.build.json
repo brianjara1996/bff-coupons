@@ -1,0 +1,15 @@
+{
+  "extends": "./tsconfig.json",
+  "exclude": [
+    "node_modules",
+    "coverage",
+    "test",
+    "dist",
+    "jest.*.ts",
+    "**/*spec.ts",
+    "**/*api-program.ts",
+    "webpack.*.js",
+    "**/__test__",
+    "**/__mocks__"
+  ]
+}

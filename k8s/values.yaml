@@ -1,0 +1,63 @@
+apiVersion: v1
+environment: main
+namespace: backend
+
+hpa:
+  minReplicas: 1
+  maxReplicas: 1
+
+backend:
+  image:
+    repository: 682320626241.dkr.ecr.us-east-1.amazonaws.com/coupons-bff
+    tag: "from_cd"
+    pullPolicy: Always
+
+  replicaCount: 1
+  historyLimitReplicas: 0
+  resources:
+    requests:
+      cpu: 100m
+    limits:
+      cpu: 250m
+
+  service:
+    name: backend
+    data:
+      type: Internal
+      port: 8080
+      protocol: TCP
+      target_port: 8080
+      name: http
+      basepath: "/v1/seed/?(.*)"
+
+  configmap:
+    PORT: "8080"
+    APP_STAGE: "dev"
+    API_PREFIX: SEED
+    CONTEXT: v1/seed
+    ORIGINS: "http://localhost:3000,http://localhost:8080"
+    ALLOWED_HEADERS: "Content-Type,Authorization,Set-Cookie,Access-Control-Allow-Origin,Access-Control-Allow-Credentials,Cache-Control,Pragma"
+    ALLOWED_METHODS: "GET,HEAD,PUT,POST,DELETE,PATCH,OPTIONS"
+    #PROPAGATE_HEADERS: x-custom-header
+    CORS_ENABLED: "true"
+    CORS_CREDENTIALS: "true"
+    SKIP_HEALTH_CHECKS: observability
+    SWAGGER_PATH: docs
+    SWAGGER_ENABLED: "true"
+    TRACING_ENDPOINT: http://open-telemetry-collector-collector.otel:4318/v1/traces
+    LOG_OBFUSCATE: message.config.url,message.config.params,message.config.headers
+    LOG_EXCLUDE_CONTENT_TYPE: application/pdf,application/x-download
+    OBSERVABILITY_INDEX_NAME: coupons-bff
+    OBSERVABILITY_NODE: "http://localhost:9200"
+    OBSERVABILITY_DOCUMENT_OBFUSCATE: headers.request['authorization'],headers.request['apiKey']
+    NESTJS_API_URL: https://nestjs-ms.prismamp.com/v1/nestjs-template
+    NESTJS_API_URL_LIVENESS: /v1/nestjs-template/health/liveness
+    AZURE_AD_CLIENT_ID: "replace-by-user"
+    AZURE_AD_TENANT_ID: "replace-by-user"
+    AZURE_AD_SCOPES: "replace-by-user"
+
+  secrets:
+    TEST_KEY: "testKeyEnv-test"
+    CSRF_SECRET: "-- Request a valid secret from the IT security team --"
+    OBSERVABILITY_NODE_USERNAME: "add-os-user"
+    OBSERVABILITY_NODE_PASSWORD: "add-os-pass"
